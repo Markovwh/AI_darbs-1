@@ -3,8 +3,6 @@ import re
 from dotenv import load_dotenv
 from openai import OpenAI
 
-
-
 # Izmanto .env failu, lai iegūtu API key
 load_dotenv()
 
@@ -27,7 +25,7 @@ def read_input(file_path="AI_darbs-1/text.txt"):
     return text
 
 user_text = read_input()
-print(f"Teksts no text.txt:\n{user_text}\n")
+print(f"Saturs no text.txt:\n{user_text}\n")
 
 
 
